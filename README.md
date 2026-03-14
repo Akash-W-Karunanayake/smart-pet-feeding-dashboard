@@ -1,4 +1,4 @@
-# PetFeed Smart Dashboard — Rocky
+# PetFeed Smart Dashboard
 
 Smart IoT Pet Feeding Dashboard Prototype with 4 interactive dashboards: Real-Time Monitoring, Analytics & Visualization, Schedule & Control, and Intelligent Decision Support.
 
