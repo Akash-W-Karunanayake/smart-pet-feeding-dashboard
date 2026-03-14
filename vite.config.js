@@ -3,9 +3,7 @@ import react from '@vitejs/plugin-react'
 
 export default defineConfig({
   plugins: [react()],
-  base: '/smart-pet-feeder/',
   server: {
-    port: 3000,
-    open: '/smart-pet-feeder/'
+    port: 3000
   }
 })
